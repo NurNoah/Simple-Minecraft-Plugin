@@ -1,0 +1,52 @@
+name: Testnoah
+version: '${project.version}'
+main: de.nurnoah.testnoah.Testnoah.Main
+api-version: 1.19
+authors: [ noah ]
+description: testing
+commands:
+  location:
+    description: Zeigt die Koordinaten eines Spielers an.
+    usage: /location [Spieler]
+    aliases: [l,loc,coord]
+  ping:
+    description: zeigt ping.
+    usage: /ping
+    aliases: [p]
+  day:
+    description: makes day
+    usage: /day
+    aliases: [d]
+  sun:
+    description: macht schön wetter
+    usage: /sun
+    aliases: [s]
+  gm:
+    description: ändert gamemode
+    usage: /gm [art]
+    aliases: [g,gmode]
+    permission: minecraft.command.op
+  fly:
+    description: man kann halt fliegen
+    usage: /fly
+    aliases: [f]
+    permission: minecraft.command.op
+  keeploadchunk:
+    description: loadet immer chunk
+    usage: /keeploadchunk
+  unloadchunk:
+    description: unloadet chunk
+    usage: /unloadchunk
+  chat:
+    description: chat as a nother person
+    usage: /chat [name] [text]
+  vanish:
+    description: keck
+    usage: /vanish
+    aliases: [v]
+  addzitat:
+    description: "Fügt ein Zitat hinzu und speichert es in der Datenbank."
+    usage: "/addzitat [Name] [Zitat]"
+  showzitat:
+    description: "Zeigt alle Zitate oder ein bestimmtes Zitat basierend auf der ID an."
+    usage: "/showzitat all oder /showzitat [id]"
