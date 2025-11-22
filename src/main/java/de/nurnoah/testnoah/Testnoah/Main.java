@@ -1,10 +1,7 @@
 package de.nurnoah.testnoah.Testnoah;
 
 import de.nurnoah.testnoah.Testnoah.Commands.*;
-import de.nurnoah.testnoah.Testnoah.listeners.DeathListener;
-import de.nurnoah.testnoah.Testnoah.listeners.Joinlistener;
-import de.nurnoah.testnoah.Testnoah.listeners.KeepChunksLoadedPlugin;
-import de.nurnoah.testnoah.Testnoah.listeners.QuitListner;
+import de.nurnoah.testnoah.Testnoah.listeners.*;
 import org.bukkit.Bukkit;
 import org.bukkit.plugin.PluginManager;
 import org.bukkit.plugin.java.JavaPlugin;
@@ -21,6 +18,7 @@ public final class Main extends JavaPlugin {
     @Override
     public void onEnable() {
         PluginManager pm = Bukkit.getPluginManager();
+        new BackupManager(this);
 
         pm.registerEvents(new Joinlistener(), this);
         pm.registerEvents(new QuitListner(), this);
