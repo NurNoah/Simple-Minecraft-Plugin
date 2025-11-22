@@ -17,7 +17,7 @@ public class Joinlistener implements Listener {
 
         // Join-Nachricht setzen
         event.setJoinMessage(ChatColor.GOLD.toString() + ChatColor.BOLD + player.getName() + ChatColor.RESET + ChatColor.GOLD + " ist jetzt hier!");
-
+        /*
         // Überprüfen, ob der Spieler das erste Mal beitritt
         if (!player.hasPlayedBefore()) {
             // Zielposition für neue Spieler (z. B. Spawn bei 100, 65, 100 in der Welt "world")
@@ -31,6 +31,6 @@ public class Joinlistener implements Listener {
 
             // Nachricht an den neuen Spieler
             player.sendMessage(ChatColor.GREEN + "Willkommen auf dem Server! Du wurdest an den Spawn teleportiert und in den Adventure-Modus versetzt.");
-        }
+        }*/
     }
 }
